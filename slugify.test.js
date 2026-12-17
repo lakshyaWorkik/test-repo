@@ -9,6 +9,11 @@ const cases = [
   ['SINGLE', 'single'],
   ['', ''],
   ['   ', ''],
+  ['Hello, World!', 'hello-world'],
+  ['C++ & Rust: a guide?', 'c-rust-a-guide'],
+  ['(draft) - v2.0', 'draft-v2-0'],
+  ['!!!', ''],
+  ['café au lait', 'café-au-lait'],
 ];
 
 for (const [input, expected] of cases) {
